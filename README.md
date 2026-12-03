@@ -1,3 +1,5 @@
+Esta web esta hecha con fines educativos
+
 # Elite Fútbol Kits — Tienda Online & Panel de Gestión
 
 Aplicación web full-stack desarrollada para **Elite Fútbol Kits** (`@elitefutbol_kits`), un proyecto de venta de camisetas de fútbol retro y de temporada actual.
